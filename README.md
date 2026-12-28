@@ -17,13 +17,13 @@ A Terraform module for managing an [Amazon SNS](https://docs.aws.amazon.com/sns/
 | Name | Version |
 |------|---------|
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.0 |
-| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 5.8, < 7.0 |
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | >= 6.0, < 7.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 5.8, < 7.0 |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | >= 6.0, < 7.0 |
 
 ---
 
@@ -39,7 +39,7 @@ The module always renders both an access policy and a delivery policy from a fil
 
 ```hcl
 module "sns" {
-  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v3.0"
 
   accountID = "123456789012"
   name      = "vss-alerts"
@@ -55,7 +55,7 @@ Create an encrypted topic and fan it out to an email address, an SQS queue and a
 
 ```hcl
 module "sns_encrypted" {
-  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v3.0"
 
   accountID = "123456789012"
   name      = "vss-alerts"
@@ -87,7 +87,7 @@ Subscribe an external HTTPS webhook and disable endpoint auto confirmation so th
 
 ```hcl
 module "sns_webhook" {
-  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v2.0"
+  source = "git::https://github.com/virsas/terraform-aws-sns.git?ref=v3.0"
 
   accountID = "123456789012"
   name      = "vss-webhooks"
